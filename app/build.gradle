@@ -300,12 +300,12 @@ dependencies {
     // https://mvnrepository.com/artifact/com.siemens.ct.exi/exificient
     implementation 'com.siemens.ct.exi:exificient:1.0.7'
 
-	implementation "org.jetbrains.kotlinx:kotlinx-serialization-core:1.9.0"
-	implementation "org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0"
+	implementation "org.jetbrains.kotlinx:kotlinx-serialization-core:1.10.0"
+	implementation "org.jetbrains.kotlinx:kotlinx-serialization-json:1.10.0"
 
-    implementation 'com.google.ar:core:1.43.0'
+    implementation 'com.google.ar:core:1.53.0'
 
-    implementation 'net.java.dev.jna:jna:5.13.0@aar'
+    implementation 'net.java.dev.jna:jna:5.17.0@aar'
     implementation 'com.alphacephei:vosk-android:0.3.47@aar'
     implementation project(':models')
 
@@ -320,7 +320,7 @@ dependencies {
 
 
     // Osmdroid & Maps
-    def osmdroid_version = '6.1.14'
+    def osmdroid_version = '6.1.20'
     implementation "org.osmdroid:osmdroid-android:$osmdroid_version"
     implementation "org.osmdroid:osmdroid-wms:$osmdroid_version"
     implementation("org.osmdroid:osmdroid-geopackage:$osmdroid_version") {
@@ -329,10 +329,10 @@ dependencies {
     implementation 'com.github.MKergall:osmbonuspack:6.9.0'
     implementation "mil.nga:mgrs:2.1.3"
 
-    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.12.2'
     testImplementation 'org.assertj:assertj-core:3.27.3'
-    testImplementation 'org.mockito:mockito-core:5.16.1'
-    testImplementation 'org.mockito:mockito-junit-jupiter:5.16.1'
+    testImplementation 'org.mockito:mockito-core:5.18.0'
+    testImplementation 'org.mockito:mockito-junit-jupiter:5.18.0'
 }
 
 configurations.all {
